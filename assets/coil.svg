@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 80" preserveAspectRatio="none" width="100" height="80">
+<defs>
+<linearGradient id="crease" x1="0" x2="1"><stop offset="0" stop-color="#3b2a1c" stop-opacity="0"/><stop offset=".42" stop-color="#3b2a1c" stop-opacity=".16"/><stop offset=".5" stop-color="#2a1b10" stop-opacity=".34"/><stop offset=".58" stop-color="#3b2a1c" stop-opacity=".16"/><stop offset="1" stop-color="#3b2a1c" stop-opacity="0"/></linearGradient>
+<linearGradient id="wire" gradientUnits="userSpaceOnUse" x1="0" y1="32" x2="0" y2="47"><stop offset="0" stop-color="#fbfbfb"/><stop offset=".3" stop-color="#d9d9dc"/><stop offset=".62" stop-color="#8b8b92"/><stop offset="1" stop-color="#3d3d44"/></linearGradient>
+<radialGradient id="hole" cx=".5" cy=".4" r=".7"><stop offset="0" stop-color="#1b110c"/><stop offset=".8" stop-color="#3a2a20"/><stop offset="1" stop-color="#5a4636"/></radialGradient>
+<filter id="blur" x="-20%" y="-60%" width="140%" height="240%"><feGaussianBlur stdDeviation="1.6"/></filter>
+</defs>
+<rect width="100" height="80" fill="url(#crease)"/>
+<ellipse cx="27" cy="41" rx="6.2" ry="5.4" fill="url(#hole)"/>
+<ellipse cx="73" cy="41" rx="6.2" ry="5.4" fill="url(#hole)"/>
+<ellipse cx="27" cy="41" rx="6.2" ry="5.4" fill="none" stroke="#f6ecd8" stroke-opacity=".5" stroke-width=".7"/>
+<ellipse cx="73" cy="41" rx="6.2" ry="5.4" fill="none" stroke="#f6ecd8" stroke-opacity=".5" stroke-width=".7"/>
+<path d="M21 44.5 C38 37 62 37 79 44.5" fill="none" stroke="#1d130d" stroke-opacity=".5" stroke-width="7" stroke-linecap="round" filter="url(#blur)" transform="translate(0 3.4)"/>
+<path d="M22 41.5 C38 34 62 34 78 41.5" fill="none" stroke="#2c2c31" stroke-width="7.4" stroke-linecap="round"/>
+<path d="M22 41.5 C38 34 62 34 78 41.5" fill="none" stroke="url(#wire)" stroke-width="5.6" stroke-linecap="round" transform="translate(0 .1)"/>
+<path d="M24 39.3 C39 32.6 61 32.6 76 39.3" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="1.5" stroke-linecap="round"/>
+<path d="M22 43.6 C38 37.4 62 37.4 78 43.6" fill="none" stroke="#18181c" stroke-opacity=".35" stroke-width="1" stroke-linecap="round"/>
+</svg>
